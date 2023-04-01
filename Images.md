@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/51509760/229291653-e97c39c6-abbb-427f-aa1b-26ea38fbc8b8.png)
+![Terrain2](https://user-images.githubusercontent.com/51509760/229291989-3135ca57-f41c-4c8a-b390-4c9d967defa0.gif)
